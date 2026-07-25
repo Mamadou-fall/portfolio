@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Projets - Mamadou Fall</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrapper">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">MMD</span>
+      Mamadou Fall
+    </a>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html">Competences</a></li>
+        <li><a href="projets.html" class="actif">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Projets</p>
+      <h1 class="section-title">Quelques realisations</h1>
+
+      <div class="projects-grid">
+
+        <a href="projet-vitrine.html" class="project-card">
+          <div class="project-number">01</div>
+          <h2 class="project-name">Site vitrine HTML/CSS</h2>
+          <p class="project-desc">
+            Un site vitrine responsive concu pour presenter clairement une
+            activite et donner envie de prendre contact.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </a>
+
+        <a href="projet-kaayfay.html" class="project-card">
+          <div class="project-number">02</div>
+          <h2 class="project-name">KaayFay</h2>
+          <p class="project-desc">
+            Une application de portefeuille numerique pensee pour le Senegal
+            et l'Afrique de l'Ouest.
+          </p>
+          <div class="tags">
+            <span class="tag">Conception</span>
+            <span class="tag">UX</span>
+            <span class="tag">Mobile</span>
+          </div>
+        </a>
+
+        <a href="projet-gestion.html" class="project-card">
+          <div class="project-number">03</div>
+          <h2 class="project-name">Gestionnaire de depenses</h2>
+          <p class="project-desc">
+            Une application en Python pour suivre ses depenses personnelles :
+            ajout, consultation et analyse simple des entrees et sorties d'argent.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Gestion</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Mamadou Fall - construit avec HTML et CSS</p>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navList = document.getElementById("navList");
+  menuBtn.addEventListener("click", function () {
+    navList.classList.toggle("open");
+  });
+</script>
+</body>
+</html>

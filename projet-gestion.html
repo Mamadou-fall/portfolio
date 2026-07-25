@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Gestionnaire de depenses - Projet de Mamadou Fall</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrapper">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">MMD</span>
+      Mamadou Fall
+    </a>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html">Competences</a></li>
+        <li><a href="projets.html" class="actif">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container project-detail-header">
+    <a href="projets.html" class="back-link">&larr; Retour aux projets</a>
+    <h1 class="project-detail-title">Gestionnaire de depenses</h1>
+
+    <p class="project-detail-desc">
+      Une application en Python pour suivre ses depenses personnelles :
+      ajout, consultation et analyse simple des entrees et sorties d'argent.
+    </p>
+
+    <div class="detail-block">
+      <h3>Ce que j'ai travaille</h3>
+      <p>
+        Logique de programmation en Python, structuration des donnees, et
+        calcul de statistiques simples (total, moyenne) sur les depenses.
+      </p>
+    </div>
+
+    <div class="tags">
+      <span class="tag">Python</span>
+      <span class="tag">Gestion</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Mamadou Fall - construit avec HTML et CSS</p>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navList = document.getElementById("navList");
+  menuBtn.addEventListener("click", function () {
+    navList.classList.toggle("open");
+  });
+</script>
+</body>
+</html>

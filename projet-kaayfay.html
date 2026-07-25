@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>KaayFay - Projet de Mamadou Fall</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrapper">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">MMD</span>
+      Mamadou Fall
+    </a>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html">Competences</a></li>
+        <li><a href="projets.html" class="actif">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container project-detail-header">
+    <a href="projets.html" class="back-link">&larr; Retour aux projets</a>
+    <h1 class="project-detail-title">KaayFay</h1>
+    <p class="project-detail-meaning">KaayFay signifie "viens payer" en wolof.</p>
+
+    <img src="kaayfay.png" alt="Ecran d'accueil de l'application KaayFay" class="project-screenshot">
+
+    <p class="project-detail-desc">
+      KaayFay est une idee d'application de portefeuille numerique pensee
+      pour le Senegal et l'Afrique de l'Ouest. L'objectif est de simplifier
+      les paiements du quotidien et de regrouper les services financiers
+      dans une seule application, avec une interface simple et rapide.
+    </p>
+
+    <div class="detail-block">
+      <h3>Fonctionnalites prevues</h3>
+      <p>
+        Inscription par numero de telephone ou email, tableau de bord avec
+        solde et historique des transactions, envoi et reception d'argent
+        entre utilisateurs, paiement et generation de QR code, suivi simple
+        des depenses avec des statistiques de base.
+      </p>
+    </div>
+
+    <div class="detail-block">
+      <h3>Securite</h3>
+      <p>Connexion protegee par code PIN et authentification biometrique.</p>
+    </div>
+
+    <div class="detail-block">
+      <h3>Langues</h3>
+      <p>Interface prevue en francais, wolof et anglais.</p>
+    </div>
+
+    <div class="detail-block">
+      <h3>Prochaines etapes</h3>
+      <p>
+        Integration future avec des services de mobile money comme Wave et
+        Orange Money, paiement de factures, paiements marchands et cartes
+        virtuelles.
+      </p>
+    </div>
+
+    <div class="tags">
+      <span class="tag">Conception</span>
+      <span class="tag">UX</span>
+      <span class="tag">Mobile</span>
+      <span class="tag">Fintech</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Mamadou Fall - construit avec HTML et CSS</p>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navList = document.getElementById("navList");
+  menuBtn.addEventListener("click", function () {
+    navList.classList.toggle("open");
+  });
+</script>
+</body>
+</html>

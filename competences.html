@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Competences - Mamadou Fall</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrapper">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">MMD</span>
+      Mamadou Fall
+    </a>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html" class="actif">Competences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Competences</p>
+      <h1 class="section-title">Ce que je sais faire</h1>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-hex">HTM</div>
+          <h3 class="skill-name">HTML</h3>
+          <p class="skill-desc">Structurer une page web de maniere claire et semantique.</p>
+          <p class="skill-level">Niveau : confirme</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-hex">CSS</div>
+          <h3 class="skill-name">CSS</h3>
+          <p class="skill-desc">Mise en page responsive avec Flexbox et Grid.</p>
+          <p class="skill-level">Niveau : confirme</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-hex">JS</div>
+          <h3 class="skill-name">JavaScript</h3>
+          <p class="skill-desc">Rendre une page interactive : menus, evenements, logique simple.</p>
+          <p class="skill-level">Niveau : bases</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-hex">PY</div>
+          <h3 class="skill-name">Python</h3>
+          <p class="skill-desc">Ecrire des scripts et des petits programmes de gestion.</p>
+          <p class="skill-level">Niveau : notions</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-hex">SQL</div>
+          <h3 class="skill-name">SQL</h3>
+          <p class="skill-desc">Bases des requetes et des bases de donnees relationnelles.</p>
+          <p class="skill-level">Niveau : notions</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-hex">GIT</div>
+          <h3 class="skill-name">Git &amp; GitHub</h3>
+          <p class="skill-desc">Suivi de versions, commits, et publication de mes projets.</p>
+          <p class="skill-level">Niveau : bases</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Mamadou Fall - construit avec HTML et CSS</p>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navList = document.getElementById("navList");
+  menuBtn.addEventListener("click", function () {
+    navList.classList.toggle("open");
+  });
+</script>
+</body>
+</html>

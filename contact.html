@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title>Contact - Mamadou Fall</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrapper">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">MMD</span>
+      Mamadou Fall
+    </a>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="competences.html">Competences</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html" class="actif">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1 class="section-title">Une idee, un projet ? Parlons-en</h1>
+      <p class="contact-intro">
+        Je suis toujours ouvert a echanger sur un projet, une opportunite
+        de stage, ou simplement pour discuter developpement.
+      </p>
+
+      <div class="contact-grid">
+
+        <a href="mailto:fatina200118@gmail.com" class="contact-card">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">fatina200118@gmail.com</span>
+        </a>
+
+        <a href="https://github.com/Mamadou-fall" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">Mamadou-fall</span>
+        </a>
+
+        <a href="https://www.instagram.com/scarymmd/" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@scarymmd</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Mamadou Fall - construit avec HTML et CSS</p>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const navList = document.getElementById("navList");
+  menuBtn.addEventListener("click", function () {
+    navList.classList.toggle("open");
+  });
+</script>
+</body>
+</html>
